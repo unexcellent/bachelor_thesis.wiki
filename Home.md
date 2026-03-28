@@ -1,0 +1,1 @@
+This wiki contains random notes and knowledge that ultimately form the basis for the bachelor thesis. This wiki will not be held to the same scientific standards as the thesis itself though so stay cautious about incomplete and wrong information.
