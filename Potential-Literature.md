@@ -1,0 +1,4 @@
+- https://ieeexplore.ieee.org/abstract/document/10767978
+- https://www.amazon.de/-/en/Image-Communications-Handbook-Ralph-Taggart/dp/0872598616
+- https://archive.org/details/arrlhandbookforr0000arrl/page/n1323/mode/2up
+- http://www.barberdsp.com/downloads/Dayton%20Paper.pdf
