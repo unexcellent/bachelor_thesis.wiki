@@ -1,4 +1,4 @@
-Software is never finished, only abandoned. The SSTV must have update capabilities to ensure resilience against errors and enable further development after flight model integration.
+The SSTV must have update capabilities to ensure resilience against errors and enable further development after flight model integration.
 
 ![](https://github.com/user-attachments/assets/fe2059d8-6fdc-4856-b6ee-122e491423dd)
 
