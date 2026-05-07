@@ -1,0 +1,1 @@
+Both cameras are connected to the ESP32 using [MIPI-CSI](https://en.wikipedia.org/wiki/Camera_Serial_Interface), a high-speed interface using differential signaling.
